@@ -1,0 +1,28 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: high-availability-app
+  labels:
+    app: high-availability-app
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: high-availability-app
+  template:
+    metadata:
+      labels:
+        app: high-availability-app
+    spec:
+      containers:
+      - name: high-availability-app
+        image: 975050024946.dkr.ecr.ap-south-1.amazonaws.com/high-availability-app:latest
+        ports:
+        - containerPort: 5000
+        resources:
+          requests:
+            cpu: "100m"
+            memory: "128Mi"
+          limits:
+            cpu: "500m"
+            memory: "256Mi"
