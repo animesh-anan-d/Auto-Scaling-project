@@ -99,5 +99,3 @@ Animesh Anand
 📧 animesh.anand2001@gmail.com
 
 ## ScreenShots
-
-![alt text](<Screenshot 2025-09-25 164135.png>) ![alt text](<Screenshot 2025-09-25 171356.png>) ![alt text](<Screenshot 2025-09-25 172437.png>) ![alt text](<Screenshot 2025-09-25 172701.png>) ![alt text](<Screenshot 2025-09-25 172909.png>) ![alt text](<Screenshot 2025-09-25 173243.png>) ![alt text](<Screenshot 2025-09-25 173335.png>) ![alt text](<Screenshot 2025-09-25 173849.png>) ![alt text](<Screenshot 2025-09-25 174023.png>) ![alt text](<Screenshot 2025-09-25 175615.png>) ![alt text](<Screenshot 2025-09-25 181057.png>) ![alt text](<Screenshot 2025-09-25 154156.png>) ![alt text](<Screenshot 2025-09-25 154738.png>) ![alt text](<Screenshot 2025-09-25 160952.png>)
